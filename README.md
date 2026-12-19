@@ -5,7 +5,7 @@
 <div style="display: flex">
 
 -  <strong>HTL Leonding Absolvent</strong> - <a href="mailto:michael.ruep@gmx.at">(hire me)</a>
--  <strong>Websites:</strong> <a href="https://websters.at">websters.at</a> <a href="https://michi.is-a.dev">michi4.dev</a>
+-  <strong>Websites:</strong> <a href="https://websters.at/?utm_source=github.com">websters.at</a> <a href="https://michi.is-a.dev">michi.is-a.dev</a>
 -  Passionate about sporting, biking, FPV drones, and cameras - OFC Programming, Computers, Systems, Linux, ...
 <br>
 <p align="center"><sup><sub>I use Arch, btw.  </sup></sup>
@@ -13,12 +13,12 @@
 
 </div>
 <p align="center">
-  <a href="https://websters.at"><img src="https://img.shields.io/badge/Website-Visit%20Now!-blue?style=for-the-badge"></a>
+  <a href="https://websters.at/?utm_source=github.com"><img src="https://img.shields.io/badge/Website-Visit%20Now!-blue?style=for-the-badge"></a>
 </p>
 
 ### Current Projects:  
 
-#### **<a href="https://websters.at">WEBSTERS</a>**
+#### **<a href="https://websters.at/?utm_source=github.com">WEBSTERS</a>**
 ---
 - **[Alex-Brot](https://github.com/Alex-Brot)**: Easy AIO Container Shop Solution with Webshop.
 - **[SpaceRunner](https://github.com/Michi4/SpaceRunner)**: A Vanilla JS Canvas Platformer Game.
